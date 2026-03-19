@@ -12,7 +12,7 @@ import Morempathy from "@/components/morempathy/Morempathy";
 import Testimony from "@/components/testimony/Testimony";
 import ConsultExperts from "@/components/consultExperts/ConsultExperts";
 // import Form from "@/components/Form/Form";
-import Footer from "@/components/Footer/Footer";
+import Footer from "@/components/footer/Footer";
 import Form1 from "@/components/Form/Form1";
 import Form from "@/components/cursor/Form";
 
